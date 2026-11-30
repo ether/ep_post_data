@@ -1,3 +1,5 @@
+![Publish Status](https://github.com/ether/ep_post_data/workflows/Node.js%20Package/badge.svg) ![Backend Tests Status](https://github.com/ether/ep_post_data/workflows/Backend%20tests/badge.svg)
+
 # Create Pads from HTTP POST for Etherpad
 
 POST data directly into an Etherpad pad via HTTP.
