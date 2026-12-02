@@ -1,7 +1,7 @@
 {
   "name": "ep_post_data",
   "description": "Post data into Etherpad using Curl",
-  "version": "0.1.71",
+  "version": "0.1.72",
   "author": "John McLear",
   "repository": {
     "type": "git",
